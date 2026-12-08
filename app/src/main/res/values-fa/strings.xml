@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">میکسر صدا</string>
+    <string name="lang_switch">English</string>
+    <string name="percent">%1$d٪</string>
+
+    <string name="status_on">میکسر روشن است</string>
+    <string name="status_off">میکسر خاموش است</string>
+    <string name="status_on_desc">صدای هر برنامه جداگانه تنظیم می‌شود</string>
+    <string name="status_off_desc">همه‌ی برنامه‌ها با صدای عادی پخش می‌شوند</string>
+
+    <string name="setup_title">راه‌اندازی</string>
+    <string name="setup_progress">%1$d از %2$d</string>
+    <string name="step_done">فعال است ✓</string>
+    <string name="optional">اختیاری</string>
+
+    <string name="step_popup_title">پاپ‌آپ دکمه‌های صدا</string>
+    <string name="step_popup_desc">با زدن دکمه‌ی صدا، به‌جای پنل معمولی اندروید، پنل میکسر باز شود.</string>
+    <string name="step_popup_button">روشن کردن</string>
+    <string name="step_popup_where">در صفحه‌ای که باز می‌شود، «برنامه‌های نصب‌شده» را بزنید، «میکسر صدا» را انتخاب و روشن کنید.</string>
+    <string name="step_popup_why">چرا این دسترسی لازم است؟</string>
+    <string name="step_popup_disclosure">اندروید فقط از راه «دسترس‌پذیری» اجازه می‌دهد برنامه‌ای دکمه‌های صدا را بگیرد. میکسر صدا فقط دکمه‌های صدا را می‌بیند؛ صفحه، نوشته‌ها یا هیچ اطلاعات شخصی شما را نمی‌خواند و چیزی از گوشی بیرون نمی‌فرستد.</string>
+    <string name="step_popup_restricted">اگر گزینه خاکستری بود یا پیام «تنظیم محدودشده» آمد: تنظیمات گوشی ← برنامه‌ها ← میکسر صدا ← منوی ⋮ بالای صفحه ← «Allow restricted settings». بعد دوباره امتحان کنید.</string>
+
+    <string name="step_games_title">کنترل صدای بازی‌ها</string>
+    <string name="step_games_desc">آهنگ‌ها خودکار پیدا می‌شوند. برای کنترل کامل بازی‌ها و همه‌ی برنامه‌ها (همه‌ی صداهایشان، بدون تأخیر) یک دستور را یک بار اجرا کنید. بعد از هر بار خاموش و روشن شدن گوشی، دوباره لازم است.</string>
+    <string name="step_games_restart">گوشی دوباره روشن شده؛ برای برگشتن کنترل کامل، دستور زیر را دوباره اجرا کنید. تا آن موقع کنترل ساده (با تأخیر و ناقص) فعال است.</string>
+    <string name="step_games_how">چطور؟</string>
+    <string name="hide_steps">بستن راهنما</string>
+    <string name="step_games_pc">با کامپیوتر: «USB debugging» را در تنظیمات توسعه‌دهنده‌ی گوشی روشن کنید، گوشی را با کابل وصل کنید و این دستور را در کامپیوتر اجرا کنید:</string>
+    <string name="step_games_phone">بدون کامپیوتر: «Wireless debugging» را روشن کنید و این دستور را در برنامه‌ی LADB یا aShell (همراه Shizuku) روی خود گوشی اجرا کنید:</string>
+    <string name="games_blocked">اجازه داده شده، ولی سیستم این گوشی جلوی پیدا کردن برنامه‌ها را گرفته. فعلاً فقط برنامه‌های موسیقی کنترل می‌شوند.</string>
+    <string name="copy">کپی دستور</string>
+    <string name="copied">کپی شد</string>
+    <string name="check_again">بررسی دوباره</string>
+
+    <string name="mixer_title">صدای برنامه‌ها</string>
+    <string name="media_title">صدای اصلی</string>
+    <string name="media_desc">بازی و هر چیز دیگر</string>
+    <string name="app_idle">در حال اجرا · الان صدایی ندارد</string>
+    <string name="app_playing">در حال پخش</string>
+    <string name="app_saved">تنظیم ذخیره‌شده · پخش نمی‌شود</string>
+    <string name="app_limited">کنترل محدود: تا حدود ۲۰٪ کم می‌شود، نه کاملاً بی‌صدا</string>
+    <string name="app_unsupported">سیستم اجازه‌ی کنترل صدای این برنامه را نداد</string>
+    <string name="details">جزئیات خطا</string>
+    <string name="hide_details">بستن جزئیات</string>
+    <string name="empty_title">هنوز برنامه‌ای پیدا نشده</string>
+    <string name="empty_desc">یک آهنگ پخش کنید تا این‌جا ظاهر شود. اگر نیامد، یک بار مکث و دوباره پخش کنید.</string>
+    <string name="mute">بی‌صدا</string>
+    <string name="unmute">باصدا</string>
+
+    <string name="popup_toggle_title">پاپ‌آپ دکمه‌های صدا</string>
+    <string name="popup_toggle_desc">دکمه‌ی صدا را بزنید؛ برای دیدن همه‌ی برنامه‌ها، دکمه‌ی پایین پاپ‌آپ را بزنید.</string>
+
+    <string name="panel_more">نمایش همه‌ی برنامه‌ها</string>
+    <string name="panel_less">بستن</string>
+    <string name="panel_open_app">باز کردن میکسر صدا</string>
+    <string name="panel_media">اصلی</string>
+    <string name="panel_nothing_playing">برنامه‌ای در حال پخش نیست</string>
+    <string name="panel_empty">یک آهنگ پخش کنید تا این‌جا ظاهر شود</string>
+    <plurals name="panel_playing_count">
+        <item quantity="one">%1$d برنامه در حال پخش</item>
+        <item quantity="other">%1$d برنامه در حال پخش</item>
+    </plurals>
+
+    <string name="notif_channel">سرویس میکسر</string>
+    <string name="notif_title">میکسر صدا فعال است</string>
+    <string name="notif_text">برای تنظیم صدای برنامه‌ها بزنید</string>
+    <string name="notif_stop">خاموش کردن</string>
+
+    <string name="a11y_label">پاپ‌آپ میکسر صدا</string>
+    <string name="a11y_description">وقتی دکمه‌های صدا را می‌زنید، به‌جای پنل صدای اندروید، پنل میکسر صدا را نشان می‌دهد. این سرویس فقط دکمه‌های صدا را می‌گیرد و هیچ‌وقت صفحه یا نوشته‌های شما را نمی‌خواند.</string>
+</resources>

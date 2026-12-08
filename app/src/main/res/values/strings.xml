@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Volume Mixer</string>
+    <string name="lang_switch">فارسی</string>
+    <string name="percent">%1$d%%</string>
+
+    <string name="status_on">Mixer is on</string>
+    <string name="status_off">Mixer is off</string>
+    <string name="status_on_desc">Each app\'s volume is applied separately</string>
+    <string name="status_off_desc">All apps play at normal volume</string>
+
+    <string name="setup_title">Setup</string>
+    <string name="setup_progress">%1$d of %2$d</string>
+    <string name="step_done">Active ✓</string>
+    <string name="optional">Optional</string>
+
+    <string name="step_popup_title">Volume-key popup</string>
+    <string name="step_popup_desc">Show the mixer instead of Android\'s volume panel when you press a volume key.</string>
+    <string name="step_popup_button">Turn on</string>
+    <string name="step_popup_where">On the screen that opens, tap “Installed apps”, choose “Volume Mixer” and turn it on.</string>
+    <string name="step_popup_why">Why is this needed?</string>
+    <string name="step_popup_disclosure">Android only lets an app catch the volume keys through an accessibility service. Volume Mixer only sees the volume keys. It never reads your screen, your text or any personal data, and nothing leaves your phone.</string>
+    <string name="step_popup_restricted">Option greyed out, or a “Restricted setting” message? Go to Settings → Apps → Volume Mixer → ⋮ menu → “Allow restricted settings”, then try again.</string>
+
+    <string name="step_games_title">Control game volume</string>
+    <string name="step_games_desc">Music apps are found automatically. For full control of games and every other app (all their sounds, no delay), run one command. It is needed again after each phone restart.</string>
+    <string name="step_games_restart">The phone was restarted. Run the command below again to bring back full control. Until then, basic control (slower, partial) is used.</string>
+    <string name="step_games_how">How?</string>
+    <string name="hide_steps">Hide guide</string>
+    <string name="step_games_pc">With a computer: turn on “USB debugging” in Developer options, connect the phone by cable, and run this command on the computer:</string>
+    <string name="step_games_phone">No computer: turn on “Wireless debugging” and run this command in LADB, or in aShell with Shizuku, on the phone itself:</string>
+    <string name="games_blocked">The permission is granted, but this phone\'s system blocks app detection. For now only music apps can be controlled.</string>
+    <string name="copy">Copy command</string>
+    <string name="copied">Copied</string>
+    <string name="check_again">Check again</string>
+
+    <string name="mixer_title">App volumes</string>
+    <string name="media_title">Main volume</string>
+    <string name="media_desc">Games and everything else</string>
+    <string name="app_idle">Running · silent right now</string>
+    <string name="app_playing">Playing</string>
+    <string name="app_saved">Saved setting · not playing</string>
+    <string name="app_limited">Limited control: goes down to about 20%, not full silence</string>
+    <string name="app_unsupported">The system didn\'t allow controlling this app\'s volume</string>
+    <string name="details">Error details</string>
+    <string name="hide_details">Hide details</string>
+    <string name="empty_title">No apps found yet</string>
+    <string name="empty_desc">Play a song and it will appear here. If it doesn\'t, pause and play again.</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+
+    <string name="popup_toggle_title">Volume-key popup</string>
+    <string name="popup_toggle_desc">Press a volume key; tap the button under the popup to see every app.</string>
+
+    <string name="panel_more">Show all apps</string>
+    <string name="panel_less">Close</string>
+    <string name="panel_open_app">Open Volume Mixer</string>
+    <string name="panel_media">Main</string>
+    <string name="panel_nothing_playing">Nothing is playing</string>
+    <string name="panel_empty">Play a song and it will appear here</string>
+    <plurals name="panel_playing_count">
+        <item quantity="one">%1$d app playing</item>
+        <item quantity="other">%1$d apps playing</item>
+    </plurals>
+
+    <string name="notif_channel">Mixer service</string>
+    <string name="notif_title">Volume Mixer is on</string>
+    <string name="notif_text">Tap to adjust app volumes</string>
+    <string name="notif_stop">Turn off</string>
+
+    <string name="a11y_label">Volume Mixer popup</string>
+    <string name="a11y_description">Shows the Volume Mixer panel instead of Android\'s volume panel when you press the volume keys. This service only catches the volume keys and never reads your screen or what you type.</string>
+</resources>
