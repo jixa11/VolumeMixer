@@ -28,6 +28,10 @@ class DebugReceiver : BroadcastReceiver() {
                 Log.i(TAG, MixerEngine.debugDump())
             }
             "io.github.volumemixer.DEBUG_STATE" -> Log.i(TAG, MixerEngine.debugDump())
+            "io.github.volumemixer.DEBUG_PANEL" -> android.os.Handler(android.os.Looper.getMainLooper()).post {
+                io.github.volumemixer.service.VolumeKeyService.current?.showPanel()
+                    ?: Log.w(TAG, "volume key service is off")
+            }
             // Plays a looping tone with SoundPool (session 0, like game sound effects) for "ms".
             "io.github.volumemixer.DEBUG_SOUNDPOOL" -> playSoundPool(context, intent.getIntExtra("ms", 10_000))
             "io.github.volumemixer.DEBUG_MEASURE" -> {

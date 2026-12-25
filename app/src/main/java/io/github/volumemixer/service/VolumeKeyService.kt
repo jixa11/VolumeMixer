@@ -28,6 +28,7 @@ class VolumeKeyService : AccessibilityService() {
         powerManager = getSystemService(PowerManager::class.java)
         MixerEngine.init(this)
         panel = VolumePanel(this)
+        current = this
         // Accessibility services start at boot, so this also brings the mixer back after a restart.
         if (MixerEngine.store.serviceEnabled) {
             try {
@@ -65,10 +66,19 @@ class VolumeKeyService : AccessibilityService() {
     override fun onUnbind(intent: android.content.Intent?): Boolean {
         panel?.destroy()
         panel = null
+        if (current === this) current = null
         return super.onUnbind(intent)
     }
 
+    /** Shows the popup as a volume key would (used by the debug build to take screenshots). */
+    fun showPanel() = panel?.onVolumeKey()
+
     companion object {
+        /** The running service, if the user turned it on. */
+        @Volatile
+        var current: VolumeKeyService? = null
+            private set
+
         fun isEnabled(context: Context): Boolean {
             val enabled = Settings.Secure.getString(
                 context.contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES

@@ -22,8 +22,8 @@ android {
         applicationId = "io.github.volumemixer"
         minSdk = 28 // DynamicsProcessing is API 28+
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 5
+        versionName = "1.2.2"
     }
 
     signingConfigs {
@@ -33,6 +33,10 @@ android {
                 storePassword = keystoreProps.getProperty("storePassword")
                 keyAlias = keystoreProps.getProperty("keyAlias")
                 keyPassword = keystoreProps.getProperty("keyPassword")
+                // Every scheme, so older or vendor installers (e.g. HyperOS) accept the APK.
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
             }
         }
     }

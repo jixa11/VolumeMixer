@@ -73,7 +73,7 @@ import io.github.volumemixer.audio.MixerEngine
 import io.github.volumemixer.ui.AppIcon
 import kotlin.math.roundToInt
 
-private val PILL_WIDTH = 54.dp
+private val PILL_WIDTH = 44.dp
 private val COLUMN_WIDTH = 64.dp
 private val COLUMN_GAP = 8.dp
 
@@ -127,7 +127,7 @@ private fun PanelCard(
 ) {
     val colors = MaterialTheme.colorScheme
     Surface(
-        shape = RoundedCornerShape(32.dp),
+        shape = RoundedCornerShape(27.dp),
         color = colors.surfaceContainer,
         shadowElevation = 14.dp,
         border = BorderStroke(1.dp, colors.outlineVariant.copy(alpha = 0.35f)),
@@ -152,15 +152,15 @@ private fun PanelCard(
 private fun CompactContent(panel: VolumePanel, playingCount: Int) {
     val colors = MaterialTheme.colorScheme
     Column(
-        Modifier.padding(7.dp),
+        Modifier.padding(5.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(7.dp),
+        verticalArrangement = Arrangement.spacedBy(5.dp),
     ) {
         MediaPill(panel, height = 210.dp)
         Box(
             Modifier
-                .size(PILL_WIDTH, 46.dp)
-                .clip(RoundedCornerShape(23.dp))
+                .size(PILL_WIDTH, 40.dp)
+                .clip(RoundedCornerShape(20.dp))
                 .background(colors.secondaryContainer)
                 .clickable { panel.setExpanded(true) },
             contentAlignment = Alignment.Center,
@@ -175,7 +175,7 @@ private fun CompactContent(panel: VolumePanel, playingCount: Int) {
                 Box(
                     Modifier
                         .align(Alignment.TopEnd)
-                        .padding(top = 6.dp, end = 8.dp)
+                        .padding(top = 3.dp, end = 4.dp)
                         .size(16.dp)
                         .clip(CircleShape)
                         .background(colors.primary),
@@ -423,7 +423,7 @@ fun PillSlider(
             Modifier
                 .align(Alignment.BottomCenter)
                 .padding(bottom = 9.dp)
-                .size(36.dp)
+                .size(34.dp)
                 .clip(CircleShape)
                 .clickable(enabled = enabled, onClick = onIconClick),
             contentAlignment = Alignment.Center,
